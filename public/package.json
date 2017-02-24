@@ -3,9 +3,25 @@
   "version": "4.0.1",
   "description": "AngularJS and Bootstrap 3 - Admin web application template.",
   "scripts": {
-    "start": "node node_modules/http-server/bin/http-server -o"
+    "start": "node init && node node_modules/http-server/bin/http-server -o"
   },
-  "keywords": [    "AngularJS", "admin", "widgets", "admin panel", "flat ui", "ui", "web app", "app", "backend", "angular", "dashboard", "bootstrap", "charts", "ui kit", "responsive"  ],
+  "keywords": [
+    "AngularJS",
+    "admin",
+    "widgets",
+    "admin panel",
+    "flat ui",
+    "ui",
+    "web app",
+    "app",
+    "backend",
+    "angular",
+    "dashboard",
+    "bootstrap",
+    "charts",
+    "ui kit",
+    "responsive"
+  ],
   "repository": "https://themepassion@bitbucket.org/themepassion/build.it.git",
   "author": "themepassion",
   "license": "UNLICENSED",

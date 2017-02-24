@@ -11,8 +11,8 @@
     "yarn": ">=0.20.0"
   },
   "scripts": {
-    "start": "gulp serve",
-    "build": "gulp",
+    "start": "node init && gulp serve",
+    "build": "node init && gulp",
     "lint": "esw *.js server config --color",
     "lint:watch": "yarn lint -- --watch",
     "test": "cross-env NODE_ENV=test ./node_modules/.bin/mocha --ui bdd --reporter spec --colors --compilers js:babel-core/register ./server/**/*.test.js",
